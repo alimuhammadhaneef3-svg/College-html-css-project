@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration Form</title>
+
+<style>
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select, textarea {
+    display: block;
+    margin-bottom: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<h1 style="text-align:center;">Student Registration Form</h1>
+
+<form>
+
+<!-- ================= Personal Info ================= -->
+<fieldset>
+<legend><b>Personal Information</b></legend>
+
+<label for="fname">First Name</label>
+<input id="fname" type="text" placeholder="Enter first name" required>
+
+<label for="lname">Last Name</label>
+<input id="lname" type="text" placeholder="Enter last name" required>
+
+<label for="email">Email</label>
+<input id="email" type="email" placeholder="Enter your Email Address" required>
+
+<label for="password">Password</label>
+<input id="password" type="password" placeholder="*****" required>
+
+<label for="phone">Phone Number</label>
+<input id="phone" type="tel" placeholder="Enter your number" required>
+
+<label for="date">Date</label>
+<input id="date" type="date" required>
+
+<!-- Gender -->
+<label><b>Gender</b></label>
+<label><input type="radio" name="gender" value="male"> Male</label>
+<label><input type="radio" name="gender" value="female"> Female</label>
+<label><input type="radio" name="gender" value="others"> Others</label>
+
+</fieldset>
+
+<!-- ================= Education ================= -->
+<fieldset>
+<legend><b>Educational Details</b></legend>
+
+<label for="qualification">Highest Qualification</label>
+<select id="qualification">
+<option value="">Select</option>
+<option>BS in Computer</option>
+<option>MS in AI</option>
+<option>PhD in Computer Science</option>
+</select>
+
+<label for="field">Field of Study</label>
+<select id="field">
+<optgroup label="Sciences">
+<option>AI</option>
+<option>Software</option>
+</optgroup>
+
+<optgroup label="Computer">
+<option>Data Science</option>
+<option>Web Engineering</option>
+</optgroup>
+</select>
+
+<!-- Skills -->
+<label><b>Skills</b></label>
+<label><input type="checkbox"> HTML</label>
+<label><input type="checkbox"> CSS</label>
+<label><input type="checkbox"> JavaScript</label>
+<label><input type="checkbox"> React</label>
+
+</fieldset>
+
+<!-- ================= Upload ================= -->
+<fieldset>
+<legend><b>Upload & Preferences</b></legend>
+
+<label for="resume">Upload your Resume</label>
+<input id="resume" type="file">
+
+<label for="time">Available Time</label>
+<input id="time" type="time">
+
+<label for="exp">Experience</label>
+<input id="exp" type="range">
+
+</fieldset>
+
+<!-- ================= Additional ================= -->
+<fieldset>
+<legend><b>Additional Information</b></legend>
+
+<label for="about">About Yourself</label>
+<textarea id="about" rows="5" placeholder="Something about you"></textarea>
+
+<label>
+<input type="checkbox" required>
+Agree to Terms and Conditions
+</label>
+
+</fieldset>
+
+<br>
+
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+</form>
+
+</body>
+</html>
